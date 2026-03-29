@@ -1,0 +1,10 @@
+{
+  "mean_dice_all": 0.7372394832215972,
+  "mean_dice_nonempty": 0.8561490736004669,
+  "median_dice_nonempty": 0.9189738035202026,
+  "min_dice_nonempty": 4.237287853925409e-09,
+  "total_slices": 396,
+  "nonempty_slices": 341,
+  "avg_inference_ms": 5.319308150898327,
+  "total_inference_s": 2.1064460277557373
+}
